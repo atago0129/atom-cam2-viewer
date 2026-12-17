@@ -1,0 +1,5 @@
+[
+  { "name": "玄関", "url": "rtsp://USER:PASSWORD@192.168.1.101:554/live" },
+  { "name": "駐車場", "url": "rtsp://USER:PASSWORD@192.168.1.102:554/live" },
+  { "name": "庭", "url": "rtsp://USER:PASSWORD@192.168.1.103:554/live" }
+]

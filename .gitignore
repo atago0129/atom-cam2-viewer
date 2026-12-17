@@ -1,0 +1,7 @@
+node_modules/
+.pnpm-store/
+cameras.json
+cameras.json.*.tmp
+recordings/
+.env
+.env.*

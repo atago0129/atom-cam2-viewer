@@ -1,0 +1,4 @@
+# 7 days, in minutes for pnpm 10
+minimumReleaseAge: 10080
+onlyBuiltDependencies:
+  - ffmpeg-static
